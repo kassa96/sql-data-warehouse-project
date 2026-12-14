@@ -33,10 +33,8 @@ In this project, you:
 ## 🛠️ Important Links & Tools
 
 - **SQL Server and SSMS:** the setup guide in `00_setup` has the links and every step.
-- **[Git](https://github.com/):** a GitHub account, to save and share your project.
 - **[draw.io](https://www.drawio.com/):** to draw the architecture and the data model.
-- **[Notion template](https://www.notion.com/templates/sql-data-warehouse-project):** the project plan, ready to copy.
-- **[Notion project steps](https://thankful-pangolin-2ca.notion.site/SQL-Data-Warehouse-Project-16ed041640ef80489667cfe2f380b269?pvs=4):** every phase and task of the project.
+- **Notion project steps** every phase and task of the project.
 
 ---
 
@@ -66,11 +64,12 @@ Develop SQL-based analytics to deliver detailed insights into:
 
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.  
 
-For more details, refer to [02_docs/requirements.md](02_docs/requirements.md).
+For more details, refer to [docs/requirements.md](02_docs/requirements.md).
 
 ---
 ## 🛡️ License
 
-[MIT](LICENSE). Use it, change it, share it, with attribution.
+[MIT](LICENSE). 
 
 ## 🌟 About me
+I am a data analyst, data scientist, and data engineer.
